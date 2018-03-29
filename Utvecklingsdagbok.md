@@ -10,3 +10,7 @@
  * Idag har jag fortsatt på min webbserver, börjat på en search funktion, samt blivit färdig med inloggningssystemet.
  * Search funktionen krånglar fortfarande vilket skapade problem i att komma framåt. 
  * Nästa gång ska jag försöka börja på en relationsdatabas för att para ihop vänner.  
+### 29/3
+ * Idag har jag gjort klart ER-diagram och gränssnitt över vyer. Samt gjort två sekvensdiagram. 
+ * Det var svårt att göra sekvensdiagram eftersom jag inte kommer ihåg hur man gjorde dem.
+ * Nästa gång ska jag göra färdigt filstrukturen för min applikation.
