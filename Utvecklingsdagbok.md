@@ -14,3 +14,7 @@
  * Idag har jag gjort klart ER-diagram och gränssnitt över vyer. Samt gjort två sekvensdiagram. 
  * Det var svårt att göra sekvensdiagram eftersom jag inte kommer ihåg hur man gjorde dem.
  * Nästa gång ska jag göra färdigt filstrukturen för min applikation.
+### 19/4 
+ * Idag har jag gjort schema delen på min info sida
+ * Det svåra idag var att komma på ett bra sätt att få fram alla scheman utan att använda för mycket kod
+ * Nästa gång ska jag skriva en filstruktur
