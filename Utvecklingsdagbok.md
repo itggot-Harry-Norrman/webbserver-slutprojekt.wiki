@@ -18,3 +18,7 @@
  * Idag har jag gjort schema delen på min info sida
  * Det svåra idag var att komma på ett bra sätt att få fram alla scheman utan att använda för mycket kod
  * Nästa gång ska jag skriva en filstruktur
+### 26/4
+ * Idag har jag fixat med modules och gjort en för min login sida
+ * Det stora problemet idag var att få mina modules att fungera så en del bugfixning
+ * Tills nästa gång ska jag göra färdigt alla modules
