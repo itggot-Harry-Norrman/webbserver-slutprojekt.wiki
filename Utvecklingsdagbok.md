@@ -25,5 +25,6 @@
 ### 3/5
  * Idag har jag gjort färdigt alla mina modules för authentication, Posts och users
  * Problemet idag var att jag aldrig tidigare jobbat med modules så jag behövde lösa problem med syntax som t.ex hur man 
- sourcar dem och hur de ska användas
+ sourcar dem och hur de ska användas. Jag behövde också söka upp ett problem med mina comments men det var bara ett and 
+ som stod fel
  * färdig
