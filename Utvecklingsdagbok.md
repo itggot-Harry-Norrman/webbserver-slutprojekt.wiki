@@ -22,3 +22,8 @@
  * Idag har jag fixat med modules och gjort en för min login sida
  * Det stora problemet idag var att få mina modules att fungera så en del bugfixning
  * Tills nästa gång ska jag göra färdigt alla modules
+### 3/5
+ * Idag har jag gjort färdigt alla mina modules för authentication, Posts och users
+ * Problemet idag var att jag aldrig tidigare jobbat med modules så jag behövde lösa problem med syntax som t.ex hur man 
+ sourcar dem och hur de ska användas
+ * färdig
